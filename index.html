@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kavita Weds Ankit — Wedding Invitation (24 January 2027)</title>
+  <meta name="description" content="With the divine blessings of Akshardham Bhagwan Swaminarayan &amp; Revered Guru Maharaj, Smt. Beena &amp; Sh. Ram Baran Verma warmly invite you to the wedding of Kavita &amp; Ankit on Sunday, 24th January 2027.">
+
+  <!-- Open Graph / WhatsApp / Social Preview Card -->
+  <!-- NOTE: Jab hosting par upload karein, og:image aur og:url me apna full https://yourdomain.com/... URL lagayein -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kavita Weds Ankit">
+  <meta property="og:title" content="Kavita Weds Ankit · Wedding Invitation">
+  <meta property="og:description" content="You're cordially invited! Sunday, 24th January 2027 at LA MAURYA BANQUET, New Delhi. Tap to open the royal invitation.">
+  <meta property="og:image" content="images/og-preview.jpg">
+  <meta property="og:image:secure_url" content="images/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kavita Weds Ankit — Sunday, 24th January 2027">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kavita Weds Ankit · Wedding Invitation">
+  <meta name="twitter:description" content="You're cordially invited! Sunday, 24th January 2027 at LA MAURYA BANQUET, New Delhi.">
+  <meta name="twitter:image" content="images/og-preview.jpg">
+  <link rel="icon" href="images/opt/akshardham-temple.png" type="image/png">
+
+  <!-- Fonts (optional online enhancement; falls back gracefully to system serif offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Ephesis&family=Noto+Serif+Devanagari:wght@400;500&family=Amita:wght@700&display=swap">
+
+  <!-- Local Template Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/journey.css">
+
+  <style>
+    .iu-lines, [data-field$="blessingText"], .ceremony__desc { white-space: pre-line; }
+    .iu-stay-notes { white-space: pre-line; overflow-wrap: anywhere; margin-top: 0.55em; }
+    [data-stay-hidden] { display: none !important; }
+    img:is([sizes=auto i],[sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px; }
+
+    /* Clean, centered Blessings section with floating sacred portraits */
+    #blessings.bless {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: clamp(56px, 8vw, 96px) 20px clamp(56px, 8vw, 96px);
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .b-deities-clean {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: clamp(16px, 3vw, 32px);
+      width: min(100%, 540px);
+      margin: 0 auto;
+    }
+    .b-sacred-frame {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      flex: 1;
+      max-width: 220px;
+    }
+    .b-arch {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 999px 999px 12px 12px;
+      overflow: hidden;
+      border: 2.5px solid #c9a14a;
+      box-shadow: 0 12px 28px rgba(74, 44, 24, 0.22);
+      background: #fff8ea;
+    }
+    .b-arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .b-sacred-frame figcaption {
+      font-family: "EB Garamond", Georgia, serif;
+      font-size: clamp(0.75rem, 1.6vw, 0.92rem);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: #5c2a14;
+      text-align: center;
+    }
+    #blessings .bless-copy {
+      max-width: 720px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 12px;
+      position: relative;
+      z-index: 3;
+    }
+    /* Ensure NO face is ever cropped in any portrait, story, or gallery card */
+    .person .ph img {
+      object-fit: cover;
+      object-position: center 12%;
+    }
+    .story .ch-arch img {
+      object-fit: cover;
+      object-position: center 15%;
+    }
+    .ga-card img {
+      object-fit: cover;
+      object-position: center 14%;
+    }
+    /* Venue card photo framing so LA MAURYA BANQUET sign shows clearly */
+    .v-photo .ph img {
+      object-fit: cover;
+      object-position: center 20%;
+    }
+    /* Make Akshardham Temple facade grand and majestic inside the hero arch */
+    .dk-facade {
+      height: 52%;
+      bottom: 26%;
+      filter: drop-shadow(0 18px 34px rgba(74, 44, 24, 0.22));
+    }
+    .dk-wing {
+      height: 40%;
+      bottom: 26%;
+      opacity: 0.9;
+      filter: drop-shadow(0 10px 22px rgba(74, 44, 24, 0.14));
+    }
+    .dk-wing.wl { left: calc(50% - 36svh); }
+    .dk-wing.wr { left: calc(50% + 36svh); }
+    .hero-stage.mob .dk-facade { height: 42%; bottom: 14.6%; }
+    .hero-stage.mob .dk-wing { height: 32%; bottom: 14.6%; }
+    .c-palace img {
+      filter: drop-shadow(0 12px 28px rgba(74, 44, 24, 0.15));
+    }
+    @media (max-width: 520px) {
+      #blessings.bless { gap: 20px; padding: 36px 12px 48px; }
+      .b-deities { width: 78%; gap: 8px; margin-top: 8%; }
+      .b-sacred-frame figcaption { font-size: 0.62rem; padding: 2px 8px; }
+    }
+  </style>
+</head>
+<body>
+<script>document.body.classList.add('is-locked');</script>
+<noscript><style>#loader{display:none}.is-locked{overflow:auto!important}#intro{display:none}#site{visibility:visible!important}</style></noscript>
+<a class="skip-link" href="#site">Skip to invitation</a>
+
+<!-- ============ 01 · ENVELOPE ============ -->
+<div id="intro" class="intro" hidden aria-label="Wedding invitation envelope">
+  <div class="intro-silk"></div>
+  <div class="intro-glow"></div>
+  <div class="intro-title" id="introTitle" aria-hidden="true">
+    <span class="it-deva deva">निमंत्रण</span>
+    <span class="it-names" id="introNames"></span>
+  </div>
+  <div class="env-stage">
+    <div class="env" id="env">
+      <img class="env-layer env-back" data-src="envelope-back" alt="">
+      <div class="env-clip" id="envClip">
+        <div class="env-paper" id="paper">
+          <img class="paper-bg" data-src="invitation-paper" alt="">
+          <div class="paper-text" id="paperText"></div>
+        </div>
+      </div>
+      <img class="env-layer env-front" data-src="envelope-front" alt="">
+      <div class="env-flap" id="flap">
+        <img class="flap-face flap-out" data-src="envelope-flap" alt="">
+        <img class="flap-face flap-in" data-src="envelope-flap" alt="">
+      </div>
+      <div class="env-ribbon" id="ribbon" aria-hidden="true">
+        <img class="rib-half rl" data-src="silk-ribbon-crop" alt="">
+        <img class="rib-half rr" data-src="silk-ribbon-crop" alt="">
+      </div>
+      <button type="button" class="seal" id="seal" aria-label="Break the wax seal to open the invitation">
+        <span class="seal-half seal-l">
+          <img data-src="wax-seal" alt="">
+          <b class="seal-ini cinzel"></b>
+        </span>
+      </button>
+      <p class="seal-hint cinzel" id="sealHint">Tap the seal</p>
+      <button type="button" class="intro-skip cinzel" id="introSkip">Skip</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ UI: progress, dock, controls ============ -->
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<nav class="dock" id="dock" aria-label="Quick navigation" hidden>
+  <button type="button" class="dock-toggle" id="dockToggle" aria-expanded="false" aria-controls="dockList" aria-label="Open navigation">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 4c1.6 3.4 4.6 5.6 4.6 9.2 0 2.5-2 4.3-4.6 4.3s-4.6-1.800-4.600-4.300C11.400 9.600 14.400 7.400 16 4z" fill="currentColor"/>
+      <path d="M5 14c4 .2 7 2.200 8.600 5.800L16 27l2.400-7.200C20 16.200 23 14.200 27 14c-1 5-4.800 9-11 12.500C9.800 23 6 19 5 14z" fill="none" stroke="currentColor" stroke-width="1.400"/>
+    </svg>
+  </button>
+  <ul class="dock-list" id="dockList"></ul>
+</nav>
+<div class="fabs" id="fabs" hidden>
+  <button type="button" class="fab" id="langBtn" aria-label="Change language" hidden></button>
+  <button type="button" class="fab" id="musicBtn" aria-label="Mute music" aria-pressed="false" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="ic-on" d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+      <path class="ic-on" d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round"/>
+      <path class="ic-off" d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+      <path class="ic-off" d="M16 9l5 6m0-6l-5 6" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linecap="round"/>
+    </svg>
+  </button>
+  <button type="button" class="fab" id="topBtn" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+</div>
+
+<!-- ============ SITE ============ -->
+<main id="site" tabindex="-1" style="visibility:hidden">
+  <!-- AKSHARDHAM ENTRANCE (layers are injected by js/animations.js) -->
+  <section id="hero" class="hero" aria-label="Welcome">
+    <div class="hero-pin" id="heroPin">
+      <div class="hero-stage" id="heroStage"></div>
+      <canvas class="petal-canvas" id="heroPetals" aria-hidden="true"></canvas>
+      <div class="hero-copy" id="heroCopy">
+        <p class="hero-eyebrow cinzel" id="heroEyebrow"></p>
+        <h1 class="hero-names" id="heroNames"></h1>
+        <div class="hero-meta" id="heroMeta"></div>
+      </div>
+      <p class="hero-scroll cinzel" id="heroScroll"><span>Scroll to enter</span><i></i></p>
+    </div>
+  </section>
+
+  <div id="sections"></div>
+</main>
+
+<!-- Lightbox + film popup -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph" hidden>
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photograph">&#8249;</button>
+  <figure class="lb-fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next photograph">&#8250;</button>
+</div>
+<div class="filmbox" id="filmbox" role="dialog" aria-modal="true" aria-label="Wedding film" hidden>
+  <button type="button" class="lb-close" id="filmClose" aria-label="Close film">&times;</button>
+  <div class="film-frame" id="filmFrame"></div>
+</div>
+
+<!-- ============ WEDDING DATA (Kavita Weds Ankit — from PDF) ============ -->
+<script>
+  window.RD_BASE = "./";
+
+  window.WEDDING_DATA = {
+    languages: { default: "en", available: ["en"] },
+    couple: {
+      bride: {
+        name: "Kavita",
+        fullName: "Kavita Verma",
+        photo: "images/client/bride-gown.jpg"
+      },
+      groom: {
+        name: "Ankit",
+        fullName: "Ankit Patel",
+        photo: "images/client/groom.jpg"
+      },
+      photo: "images/client/couple-closeup.jpg",
+      monogram: "KA",
+      firstNamed: "bride"
+    },
+    wedding: {
+      date: "2027-01-24",
+      time: "20:00",
+      timezone: "Asia/Kolkata",
+      city: "New Delhi",
+      title: "Kavita Weds Ankit"
+    },
+    invitation: {
+      personalMessage: "With the divine blessings of Bhagwan Swaminarayan, Gunatitanand Swami & Revered Guru Maharaj, we warmly invite you and your family to grace the auspicious wedding celebrations of Kavita & Ankit."
+    },
+    blessings: {
+      showShloka: true,
+      translation: "॥ श्री गणेशाय नमः ॥ — Salutations to Lord Ganesha, remove all obstacles and shower eternal blessings upon this sacred union.",
+      familyBlessing: "With the divine blessings of Bhagwan Swaminarayan (Akshardham) & Param Pujya Guru Maharaj",
+      invitationWording: "Smt. Beena & Sh. Ram Baran Verma cordially invite you to share in our joy as Kavita & Ankit begin their sacred journey together."
+    },
+    families: {
+      opening: "With the divine blessings of the Almighty & Akshardham,",
+      inviteLine: "solicit your gracious presence & blessings at the wedding ceremony of their beloved daughter",
+      weds: "Weds",
+      closing: "With Best Compliments From: All Relatives & Friends\nF-9/51, Sector-15, Rohini, Delhi-110089",
+      bride: {
+        fullName: "Kavita",
+        showParents: false,
+        parentsLabel: "Daughter of",
+        parents: ["Smt. Beena", "Sh. Ram Baran Verma"],
+        grandLabel: "Granddaughter of",
+        grandparents: ["Late Smt. Sanwari Devi", "Late Sh. Siyaram Verma"]
+      },
+      groom: {
+        fullName: "Ankit",
+        showParents: true,
+        parentsLabel: "Son of",
+        parents: ["Smt. Rajkumari", "Sh. Udayveer Patel"],
+        grandLabel: "",
+        grandparents: ["R/o 754, Pkt. GH-1, Sanskriti Apartment, Sector-28, Rohini, Delhi-110042"]
+      }
+    },
+    story: [
+      {
+        year: "Forever",
+        title: "Two Hearts, One Promise",
+        text: "Blessed by elders and guided by devotion, Kavita & Ankit come together to begin a lifelong journey of love and companionship.",
+        photo: "images/client/couple-closeup.jpg"
+      },
+      {
+        year: "Roka",
+        title: "The Sacred Ring",
+        text: "Surrounded by the warmth and blessings of both families, we exchanged rings and promised forever.",
+        photo: "images/client/couple-rings.jpg"
+      },
+      {
+        year: "Joy",
+        title: "Moments Together",
+        text: "Every smile and shared blessing leading us gracefully toward our wedding day.",
+        photo: "images/client/couple-seated.jpg"
+      },
+      {
+        year: "2027",
+        title: "The Vivaah",
+        text: "Sunday, 24th January 2027 — joining together in New Delhi with the blessings of Akshardham & our Guru Maharaj.",
+        photo: "images/opt/wedding-mandap-941.webp"
+      }
+    ],
+    events: [
+      {
+        id: "ev_tel", eventId: "ev_tel", type: "ganesh-sthapana", visible: true,
+        name: "Tel Ceremony",
+        date: "2027-01-22", time: "18:00",
+        venue: "At Our Residence",
+        address: "F-9/51, Sector-15, Rohini, Delhi-110089",
+        description: "A traditional auspicious beginning filled with prayers, warmth and family blessings.",
+        dressCode: "Traditional festive", mapUrl: "", image: ""
+      },
+      {
+        id: "ev_haldi", eventId: "ev_haldi", type: "haldi", visible: true,
+        name: "Haldi",
+        date: "2027-01-23", time: "11:00",
+        venue: "At Our Residence",
+        address: "F-9/51, Sector-15, Rohini, Delhi-110089",
+        description: "A joyful morning of turmeric, marigolds, laughter and blessings.",
+        dressCode: "Yellow & bright tones", mapUrl: "", image: ""
+      },
+      {
+        id: "ev_mehndi", eventId: "ev_mehndi", type: "mehendi", visible: true,
+        name: "Mehndi",
+        date: "2027-01-23", time: "18:00",
+        venue: "At Our Residence",
+        address: "F-9/51, Sector-15, Rohini, Delhi-110089",
+        description: "An evening of henna, folk songs and joyous celebrations.",
+        dressCode: "Greens & pastels", mapUrl: "", image: ""
+      },
+      {
+        id: "ev_sangeet", eventId: "ev_sangeet", type: "sangeet", visible: true,
+        name: "Ladies Sangeet",
+        date: "2027-01-23", time: "18:00",
+        venue: "At Our Residence",
+        address: "F-9/51, Sector-15, Rohini, Delhi-110089",
+        description: "Music, dance and cherished celebrations together with family and friends.",
+        dressCode: "Festive Indian wear", mapUrl: "", image: ""
+      },
+      {
+        id: "ev_wedding", eventId: "ev_wedding", type: "wedding", visible: true,
+        name: "Reception of Barat",
+        date: "2027-01-24", time: "20:00",
+        venue: "LA MAURYA BANQUET",
+        address: "42, Rajasthani Udyog Nagar, G.T. Karnal Road, Opp. Metro Pillar No. 123, New Delhi-110033",
+        description: "Join us to welcome the Barat and bless Kavita & Ankit on their wedding day.",
+        dressCode: "Royal traditional", mapUrl: "https://www.google.com/maps/search/?api=1&query=La+Maurya+Banquet+Rajasthani+Udyog+Nagar+GT+Karnal+Road+Delhi", image: ""
+      },
+      {
+        id: "ev_dinner", eventId: "ev_dinner", type: "reception", visible: true,
+        name: "Dinner",
+        date: "2027-01-24", time: "21:00",
+        venue: "LA MAURYA BANQUET",
+        address: "42, Rajasthani Udyog Nagar, G.T. Karnal Road, Opp. Metro Pillar No. 123, New Delhi-110033",
+        description: "A festive dinner with family, relatives and friends to celebrate the newlyweds.",
+        dressCode: "Indian formal", mapUrl: "https://www.google.com/maps/search/?api=1&query=La+Maurya+Banquet+Rajasthani+Udyog+Nagar+GT+Karnal+Road+Delhi", image: ""
+      },
+      {
+        id: "ev_doli", eventId: "ev_doli", type: "baraat", visible: true,
+        name: "Doli",
+        date: "2027-01-24", time: "",
+        venue: "LA MAURYA BANQUET",
+        address: "Taaron Ki Chhaon Mein · New Delhi-110033",
+        description: "Under the gentle light of the stars — Taaron Ki Chhaon Mein.",
+        dressCode: "", mapUrl: "", image: ""
+      }
+    ],
+    gallery: {
+      autoplay: false,
+      interval: 4500,
+      categories: [
+        {
+          id: "gallery",
+          name: "Gallery",
+          photos: [
+            { src: "images/client/couple-closeup.jpg", thumb: "images/client/couple-closeup.jpg", caption: "Kavita & Ankit" },
+            { src: "images/client/couple-rings.jpg", thumb: "images/client/couple-rings.jpg", caption: "The Engagement Ring" },
+            { src: "images/client/couple-seated.jpg", thumb: "images/client/couple-seated.jpg", caption: "Together Forever" },
+            { src: "images/client/bride-gown.jpg", thumb: "images/client/bride-gown.jpg", caption: "Kavita" },
+            { src: "images/client/bride-saree.jpg", thumb: "images/client/bride-saree.jpg", caption: "Kavita" },
+            { src: "images/client/groom.jpg", thumb: "images/client/groom.jpg", caption: "Ankit" }
+          ]
+        }
+      ]
+    },
+    films: [],
+    venues: [
+      {
+        name: "LA MAURYA BANQUET",
+        address: "42, Rajasthani Udyog Nagar, G.T. Karnal Road, Opp. Metro Pillar No. 123, New Delhi-110033",
+        photo: "images/la-maurya-banquet.jpg",
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=La+Maurya+Banquet+Rajasthani+Udyog+Nagar+GT+Karnal+Road+Delhi"
+      },
+      {
+        name: "Verma Residence (Pre-Wedding Events)",
+        address: "F-9/51, Sector-15, Rohini, Delhi-110089",
+        photo: "",
+        mapUrl: "https://www.google.com/maps/search/?api=1&query=F-9%2F51+Sector+15+Rohini+Delhi+110089"
+      }
+    ],
+    accommodation: [],
+    hospitality: [],
+    travel: "",
+    rsvp: {
+      enabled: true,
+      whatsapp: "919818057492",
+      contacts: [
+        { name: "Sh. Ram Baran Verma", relation: "Verma Family", phone: "919818057492" },
+        { name: "Verma Family", relation: "Contact", phone: "918800302833" },
+        { name: "Verma Family", relation: "Contact", phone: "919654168380" }
+      ],
+      askAdults: true,
+      askChildren: true,
+      deadline: "",
+      relatives: null
+    },
+    closing: {
+      hashtag: "#KavitaWedsAnkit",
+      message: "Your gracious presence and blessings will make this auspicious occasion truly memorable for both families.",
+      thanks: "With Best Compliments From: All Relatives & Friends",
+      relatives: [],
+      familyNames: ["Verma Family", "Patel Family"],
+      creditHtml: ""
+    },
+    brideGroomFont: null,
+    music: {
+      src: "audio/music.mp3",
+      title: ""
+    },
+    sections: [
+      { id: "blessings", visible: true },
+      { id: "couple", visible: true },
+      { id: "families", visible: true },
+      { id: "date", visible: true },
+      { id: "story", visible: true },
+      { id: "corridor", visible: false },
+      { id: "celebrations", visible: true },
+      { id: "mandap", visible: true },
+      { id: "gallery", visible: true },
+      { id: "film", visible: false },
+      { id: "venue", visible: true },
+      { id: "rsvp", visible: true },
+      { id: "closing", visible: true }
+    ]
+  };
+</script>
+
+<!-- Local Template Scripts -->
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/rsvp.js"></script>
+<script src="js/journey.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
