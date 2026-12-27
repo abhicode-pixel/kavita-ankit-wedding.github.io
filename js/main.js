@@ -180,18 +180,22 @@
     var ui = T();
     var bn = B.fullName || B.name || "Kavita", gn = G.fullName || G.name || "Ankit";
     return '<section class="sec couple couple-editorial" id="couple" data-sec="couple">' +
-      '<div class="wrap center">' +
-        head(ui.couple, ui.coupleH) +
-        '<div class="ce-art rv">' +
-          '<img src="images/couple-walk.jpg" alt="Kavita &amp; Ankit holding hands" loading="lazy" decoding="async">' +
+      '<div class="wrap">' +
+        '<div class="ce-grid">' +
+          '<div class="ce-art rv">' +
+            '<img src="images/couple-walk.jpg" alt="Kavita &amp; Ankit holding hands" loading="lazy" decoding="async">' +
+          '</div>' +
+          '<div class="ce-copy">' +
+            head(ui.couple, "") +
+            '<div class="ce-names rv" style="margin-top:16px">' +
+              '<span class="ce-n">' + esc(bn) + '</span>' +
+              '<i class="ce-amp">weds</i>' +
+              '<span class="ce-n">' + esc(gn) + '</span>' +
+            '</div>' +
+            '<div class="ce-rule rv"></div>' +
+            '<p class="ce-sub rv">' + esc(fmtDate(W.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })) + (has(W.city) ? ' · ' + esc(W.city) : '') + '</p>' +
+          '</div>' +
         '</div>' +
-        '<div class="ce-names rv">' +
-          '<span class="ce-n">' + esc(bn) + '</span>' +
-          '<i class="ce-amp">weds</i>' +
-          '<span class="ce-n">' + esc(gn) + '</span>' +
-        '</div>' +
-        '<div class="ce-rule rv"></div>' +
-        '<p class="ce-sub rv">' + esc(fmtDate(W.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })) + (has(W.city) ? ' · ' + esc(W.city) : '') + '</p>' +
       '</div>' +
     '</section>';
   };
