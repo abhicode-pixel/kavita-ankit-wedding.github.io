@@ -1,0 +1,16 @@
+# Ignore private original client PDF & raw photos (root folder only)
+/client/
+
+# Ignore unused personal bride/groom photos (keep swaminarayan.jpg & guru-maharaj.jpg)
+images/client/bride-gown.jpg
+images/client/bride-saree.jpg
+images/client/couple-closeup.jpg
+images/client/couple-rings.jpg
+images/client/couple-seated.jpg
+images/client/groom.jpg
+
+# Ignore archives & OS junk
+*.rar
+*.zip
+.DS_Store
+Thumbs.db

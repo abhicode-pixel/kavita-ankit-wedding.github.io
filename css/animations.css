@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Ram Darbar — animations.css  (keyframes + state-driven motion; transform/opacity only)
+   ========================================================================== */
+@keyframes monoReveal{to{clip-path:circle(75% at 50% 50%)}}
+@keyframes skyDrift{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}   /* left → right, seamless: 4 identical mirrored tiles */
+@keyframes curtainSway{0%,100%{transform:translate3d(0,0,0) skewX(0deg)}50%{transform:translate3d(var(--sway,6px),0,0) skewX(var(--skew,.5deg))}}
+@keyframes sealPulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.045)}}
+@keyframes hintFade{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes scrollHint{0%{transform:scaleY(0);transform-origin:50% 0}50%{transform:scaleY(1);transform-origin:50% 0}51%{transform-origin:50% 100%}100%{transform:scaleY(0);transform-origin:50% 100%}}
+@keyframes flicker{
+  0%,100%{transform:translate(-50%,-100%) scale(1,1) rotate(0);opacity:.95}
+  18%{transform:translate(-50%,-100%) scale(.94,1.06) rotate(-2deg);opacity:1}
+  37%{transform:translate(-50%,-100%) scale(1.04,.93) rotate(1.5deg);opacity:.88}
+  58%{transform:translate(-50%,-100%) scale(.97,1.08) rotate(-1deg);opacity:1}
+  79%{transform:translate(-50%,-100%) scale(1.03,.97) rotate(2deg);opacity:.92}}
+@keyframes glowPulse{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.07)}}
+.b-ganesh::before{animation-name:glowPulseFlat}
+@keyframes glowPulseFlat{0%,100%{opacity:.7}50%{opacity:1}}
+@keyframes ember{0%{transform:translate3d(0,0,0) scale(1);opacity:0}12%{opacity:.95}100%{transform:translate3d(var(--dx,10px),-160px,0) scale(.3);opacity:0}}
+@keyframes lanternSway{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+@keyframes lanternGlow{0%,100%{opacity:.8}50%{opacity:1}}
+@keyframes jasmineSway{0%,100%{transform:rotate(-.5deg)}50%{transform:rotate(.6deg)}}
+@keyframes penWrite{0%,100%{transform:rotate(8deg) translate(0,0)}30%{transform:rotate(5deg) translate(-8px,6px)}60%{transform:rotate(10deg) translate(-2px,12px)}}
+@keyframes birdsFly{0%{transform:translate3d(-60%,2vh,0);opacity:0}12%{opacity:1}85%{opacity:1}100%{transform:translate3d(190%,-4vh,0);opacity:0}}
+@keyframes birdsBob{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-1.4vh) rotate(.8deg)}}
+@keyframes shimmer{from{background-position:-200% 0}to{background-position:200% 0}}
+
+/* ----- continuous ambient motion (paused off-screen by JS via .paused / IntersectionObserver) ----- */
+.sky-track{animation:skyDrift 150s linear infinite}
+.curtain-l{--sway:16px;--skew:1deg;animation:curtainSway 9s ease-in-out infinite}
+.curtain-r{--sway:-16px;--skew:-1deg;animation:curtainSway 11s ease-in-out -3s infinite}
+.seal-hint{animation:hintFade 2.4s ease-in-out infinite}
+.seal.idle{animation:sealPulse 2.8s ease-in-out infinite}
+.b-jasmine,.m-jasmine{animation:jasmineSway 8s ease-in-out infinite}
+.lantern{animation:lanternSway 5.5s ease-in-out infinite}
+.lantern.l2{animation-duration:6.7s;animation-delay:-2s}
+.lantern.l3{animation-duration:4.9s;animation-delay:-3.4s}
+.lantern .lt-glow{animation:lanternGlow 3.4s ease-in-out infinite}
+.letter-pen.writing{animation:penWrite 1.6s ease-in-out infinite}
+.hero-scroll i{animation:scrollHint 2.4s ease-in-out infinite}
+.embers i:nth-child(1){left:10%;animation-delay:0s;--dx:12px}.embers i:nth-child(2){left:30%;animation-delay:-.9s;--dx:-10px;animation-duration:4.6s}
+.embers i:nth-child(3){left:48%;animation-delay:-1.8s;--dx:8px}.embers i:nth-child(4){left:62%;animation-delay:-2.6s;--dx:-14px;animation-duration:5s}
+.embers i:nth-child(5){left:78%;animation-delay:-3.3s;--dx:10px}.embers i:nth-child(6){left:90%;animation-delay:-.4s;--dx:-8px;animation-duration:4.4s}
+.embers i:nth-child(7){left:22%;animation-delay:-2.2s;--dx:14px;animation-duration:5.2s}.embers i:nth-child(8){left:70%;animation-delay:-1.3s;--dx:-12px}
+
+.is-paused *,.is-paused *::before,.is-paused *::after{animation-play-state:paused!important}
+.anim-off,.anim-off *{animation-play-state:paused!important}
+
+/* ----- low-power devices: keep the look, drop the continuous extras ----- */
+.lite .curtain-l,.lite .curtain-r,.lite .lantern,.lite .b-jasmine,.lite .m-jasmine,.lite .embers i:nth-child(n+4){animation:none}
+.lite .flame-glow,.lite .m-halo{animation:none;opacity:.85}
+.lite .sky-track{animation-duration:220s}
+
+/* ----- reduced motion: static, calm, no scroll-linked camera ----- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .sky-track,.curtain-l,.curtain-r,.lantern,.b-jasmine,.m-jasmine{animation:none!important}
+  .flame,.m-flames .fl{animation:none!important}
+  .embers,.petal-canvas{display:none}
+  .loader-mono{clip-path:none;animation:none}
+}
