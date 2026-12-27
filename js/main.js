@@ -130,7 +130,7 @@
     var deities =
       '<div class="b-deities-clean rv">' +
         '<figure class="b-sacred-frame"><div class="b-arch"><img src="images/client/swaminarayan.jpg" alt="Bhagwan Swaminarayan &amp; Gunatitanand Swami" loading="lazy" decoding="async"></div><figcaption>Akshar-Purushottam Maharaj</figcaption></figure>' +
-        '<figure class="b-sacred-frame"><div class="b-arch"><img src="images/client/guru-maharaj.jpg" alt="Revered Guru Maharaj" loading="lazy" decoding="async"></div><figcaption>HDH MAHANT SWAMI MAHARAJ</figcaption></figure>' +
+        '<figure class="b-sacred-frame"><div class="b-arch"><img src="images/client/guru-maharaj.jpg" alt="HDH Mahant Swami Maharaj" loading="lazy" decoding="async"></div><figcaption>HDH Mahant Swami Maharaj</figcaption></figure>' +
       '</div>';
     var copy = '<div class="bless-copy"><span class="kicker rv">' + esc(T().bless) + "</span>";
     if (show) copy += '<p class="shloka rv" lang="sa"><span>' + SHLOKA[0] + "</span><span>" + SHLOKA[1] + "</span></p>" + (has(b.translation) ? '<p class="shloka-tr rv">' + X(b.translation) + "</p>" : "");
