@@ -107,36 +107,38 @@
       position: relative;
       z-index: 3;
     }
-    /* Luxury 2-column editorial Couple spread (bright, crisp, zero muddy blend!) */
+    /* Ultra-clean FRAMELESS editorial Couple band (exact paper match, zero borders/boxes!) */
     #couple.couple-editorial {
-      padding: clamp(56px, 8vw, 100px) 20px;
+      padding: clamp(56px, 8vw, 96px) 20px;
       text-align: center;
+      background: linear-gradient(180deg, transparent 0%, rgba(251, 244, 228, 0.92) 12%, rgba(251, 244, 228, 0.92) 88%, transparent 100%);
     }
     #couple.couple-editorial .wrap {
-      max-width: 960px;
+      max-width: 900px;
       margin: 0 auto;
     }
     .ce-grid {
       display: grid;
-      grid-template-columns: minmax(260px, 430px) 1fr;
+      grid-template-columns: minmax(260px, 440px) 1fr;
       align-items: center;
-      gap: clamp(28px, 5vw, 64px);
-      margin-top: clamp(20px, 3vw, 32px);
+      gap: clamp(24px, 5vw, 56px);
+      margin-top: 0;
     }
     .ce-art {
       width: 100%;
       margin: 0 auto;
-      border-radius: 999px 999px 22px 22px;
-      overflow: hidden;
-      border: 3px solid #c99e44;
-      box-shadow: 0 18px 42px rgba(74, 44, 24, 0.2), 0 0 0 6px rgba(255, 249, 236, 0.72);
-      background: #fbf4e6;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+      background: transparent;
+      -webkit-mask-image: radial-gradient(ellipse 80% 82% at 50% 50%, #000 66%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 82% at 50% 50%, #000 66%, transparent 100%);
     }
     .ce-art img {
       width: 100%;
       height: auto;
       display: block;
-      object-fit: cover;
+      object-fit: contain;
     }
     .ce-copy {
       text-align: center;
@@ -182,9 +184,9 @@
     @media (max-width: 768px) {
       .ce-grid {
         grid-template-columns: 1fr;
-        gap: 28px;
+        gap: 20px;
       }
-      .ce-art { max-width: 360px; }
+      .ce-art { max-width: 390px; }
     }
     /* Ensure NO face is ever cropped in any portrait, story, or gallery card */
     .person .ph img {
@@ -539,14 +541,14 @@
   };
 </script>
 
-<!-- Local Template Scripts (cache-busted v6) -->
-<script src="js/vendor/gsap.min.js?v=6"></script>
-<script src="js/vendor/ScrollTrigger.min.js?v=6"></script>
-<script src="js/calendar.js?v=6"></script>
-<script src="js/gallery.js?v=6"></script>
-<script src="js/rsvp.js?v=6"></script>
-<script src="js/journey.js?v=6"></script>
-<script src="js/animations.js?v=6"></script>
-<script src="js/main.js?v=6"></script>
+<!-- Local Template Scripts (cache-busted v7) -->
+<script src="js/vendor/gsap.min.js?v=7"></script>
+<script src="js/vendor/ScrollTrigger.min.js?v=7"></script>
+<script src="js/calendar.js?v=7"></script>
+<script src="js/gallery.js?v=7"></script>
+<script src="js/rsvp.js?v=7"></script>
+<script src="js/journey.js?v=7"></script>
+<script src="js/animations.js?v=7"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>
