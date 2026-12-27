@@ -107,14 +107,14 @@
       position: relative;
       z-index: 3;
     }
-    /* Ultra-clean FRAMELESS editorial Couple band (exact paper match, zero borders/boxes!) */
+    /* Ultra-clean transparent Couple spread (true alpha PNG floating straight on silk!) */
     #couple.couple-editorial {
       padding: clamp(56px, 8vw, 96px) 20px;
       text-align: center;
-      background: linear-gradient(180deg, transparent 0%, rgba(251, 244, 228, 0.92) 12%, rgba(251, 244, 228, 0.92) 88%, transparent 100%);
+      background: transparent;
     }
     #couple.couple-editorial .wrap {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     .ce-grid {
@@ -131,14 +131,15 @@
       border-radius: 0;
       box-shadow: none;
       background: transparent;
-      -webkit-mask-image: radial-gradient(ellipse 80% 82% at 50% 50%, #000 66%, transparent 100%);
-      mask-image: radial-gradient(ellipse 80% 82% at 50% 50%, #000 66%, transparent 100%);
+      -webkit-mask-image: none;
+      mask-image: none;
     }
     .ce-art img {
       width: 100%;
       height: auto;
       display: block;
       object-fit: contain;
+      filter: drop-shadow(0 12px 24px rgba(74, 44, 24, 0.14));
     }
     .ce-copy {
       text-align: center;
@@ -541,14 +542,14 @@
   };
 </script>
 
-<!-- Local Template Scripts (cache-busted v7) -->
-<script src="js/vendor/gsap.min.js?v=7"></script>
-<script src="js/vendor/ScrollTrigger.min.js?v=7"></script>
-<script src="js/calendar.js?v=7"></script>
-<script src="js/gallery.js?v=7"></script>
-<script src="js/rsvp.js?v=7"></script>
-<script src="js/journey.js?v=7"></script>
-<script src="js/animations.js?v=7"></script>
-<script src="js/main.js?v=8"></script>
+<!-- Local Template Scripts (cache-busted v9) -->
+<script src="js/vendor/gsap.min.js?v=9"></script>
+<script src="js/vendor/ScrollTrigger.min.js?v=9"></script>
+<script src="js/calendar.js?v=9"></script>
+<script src="js/gallery.js?v=9"></script>
+<script src="js/rsvp.js?v=9"></script>
+<script src="js/journey.js?v=9"></script>
+<script src="js/animations.js?v=9"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>

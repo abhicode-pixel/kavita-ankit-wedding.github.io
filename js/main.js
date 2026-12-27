@@ -183,7 +183,7 @@
       '<div class="wrap">' +
         '<div class="ce-grid">' +
           '<div class="ce-art rv">' +
-            '<img src="images/couple-walk.jpg?v=8" alt="Kavita &amp; Ankit holding hands" loading="lazy" decoding="async">' +
+            '<img src="images/couple-walk.png?v=9" alt="Kavita &amp; Ankit holding hands" loading="lazy" decoding="async">' +
           '</div>' +
           '<div class="ce-copy">' +
             head(ui.couple, "") +
