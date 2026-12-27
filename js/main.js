@@ -177,17 +177,24 @@
   };
 
   R.couple = function () {
-    var ui = T(), people = [{ p: B, role: ui.bride, key: "bride" }, { p: G, role: ui.groom, key: "groom" }].filter(function (x) { return x.p && (x.p.name || x.p.fullName || x.p.photo); });
-    if (!people.length) return "";
-    if (!firstIsBride) people.reverse();
-    var card = function (x, i) {
-      var p = x.p, nm = p.name || p.fullName, ph = p.photo ? '<div class="ph"><img src="' + esc(p.photo) + '" alt="' + esc(nm) + '" loading="lazy" decoding="async"></div>' : '<div class="ph empty" aria-hidden="true">' + esc(mono1(nm)) + "</div>";
-      return '<article class="person' + (i % 2 ? " rev" : "") + '"><span class="ghost" aria-hidden="true">' + esc(mono1(nm)) + '</span><div class="portrait rv-mask">' + ph + '<img class="pf" src="' + src("portrait-frame", 560) + '" alt="" aria-hidden="true" loading="lazy" decoding="async"></div><div class="tx"><span class="kicker role rv">' + esc(x.role) + "</span><h3 class=\"rv\">" + esc(nm) + "</h3>" +
-        (p.fullName && p.fullName !== nm ? '<p class="full rv">' + esc(p.fullName) + "</p>" : "") + '<div class="rv" style="width:120px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:16px auto;"></div>' + "</div></article>";
-    };
-    return '<section class="sec couple" id="couple" data-sec="couple"><div class="couple-head">' + head(ui.couple, ui.coupleH) + '</div><div class="pair">' + people.map(card).join("") + "</div></section>";
+    var ui = T();
+    var bn = B.fullName || B.name || "Kavita", gn = G.fullName || G.name || "Ankit";
+    return '<section class="sec couple couple-editorial" id="couple" data-sec="couple">' +
+      '<div class="wrap center">' +
+        head(ui.couple, ui.coupleH) +
+        '<div class="ce-art rv">' +
+          '<img src="images/couple-walk.jpg" alt="Kavita &amp; Ankit holding hands" loading="lazy" decoding="async">' +
+        '</div>' +
+        '<div class="ce-names rv">' +
+          '<span class="ce-n">' + esc(bn) + '</span>' +
+          '<i class="ce-amp">weds</i>' +
+          '<span class="ce-n">' + esc(gn) + '</span>' +
+        '</div>' +
+        '<div class="ce-rule rv"></div>' +
+        '<p class="ce-sub rv">' + esc(fmtDate(W.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })) + (has(W.city) ? ' · ' + esc(W.city) : '') + '</p>' +
+      '</div>' +
+    '</section>';
   };
-
   R.story = function () {
     var S = list(D.story).filter(function (s) { return s && (has(s.title) || has(s.text) || has(s.year)); }); if (!S.length) return "";
     var ui = T();
